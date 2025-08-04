@@ -7,9 +7,6 @@ The algorithm was proposed by Jay Kadane in 1984.
 
 -Kitne possible subarrays bantae he of my arrays starting form first one
 
-
-
-*/
 #include<iostream>
 using namespace std;
 
@@ -35,8 +32,19 @@ int main(){
 
 
 
+*/
 
+#include<iostream>
+#include<vector>
+using namespace std;
 
+int maxSubarraySum(vector<int> v){
+    int sum=0; //intialise sum as zero
+    
+}
 
+int main(){
+    
+}
 
 

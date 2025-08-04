@@ -1,0 +1,200 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Build directories
+build/
+Build/
+debug/
+Debug/
+release/
+Release/
+bin/
+obj/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps
+
+# Visual Studio / Visual Studio Code
+.vs/
+.vscode/
+*.vcxproj*
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Code::Blocks
+*.depend
+*.layout
+*.cbp
+
+# CLion
+.idea/
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+*.moc.cpp
+*.qm
+*.prl
+
+# Dev-C++
+*.dev
+
+# Xcode
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+project.xcworkspace/
+xcuserdata/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Core dumps
+core
+*.core
+
+# Assembly files (usually generated)
+*.s
+*.asm
+
+# Dependency files
+*.d
+
+# Preprocessor output
+*.i
+*.ii
+
+# MSVC specific files
+*.tlog
+*.lastbuildstate
+*.unsuccessfulbuild
+*.res
+*.manifest
+*.exp
+*.ilk
+*.meta
+*.sbr
+*.bsc
+*.ncb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+*.ipch
+*.aps
+*.browse
+
+# MinGW
+*.exe.stackdump
+
+# Package files
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# Log files
+*.log
+
+# Editor backup files
+*~
+*.orig
+*.rej
+
+# Test output
+test_results/
+*.test
+
+# Profiling and debugging
+*.prof
+*.gmon
+*.bb
+*.bbg
+*.da
+
+# GDB files
+.gdb_history
+
+# Conan package manager
+conanfile.txt.lock
+conandata.yml.lock
+graph_info.json
+conanbuildinfo.*
+conanfile.pyc
+
+# vcpkg
+vcpkg_installed/
+
+# Bazel
+bazel-*
+
+# Generated documentation
+doc/
+docs/_build/
+
+# Custom build scripts output
+run
+run.exe
+
